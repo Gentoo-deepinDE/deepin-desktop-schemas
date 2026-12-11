@@ -1,0 +1,4 @@
+# github.com/linuxdeepin/go-lib v0.0.0-20230406092403-b4b4282fc513
+## explicit
+github.com/linuxdeepin/go-lib/keyfile
+github.com/linuxdeepin/go-lib/locale
